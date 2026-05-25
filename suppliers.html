@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Supplier Management</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="sidebar" id="sidebar">
+    <h2 class="logo">Inventory</h2>
+    <button id="close-btn">×</button>
+    <ul>
+      <li><a href="index.html" data-section="products"><i>📦</i> Products</a></li>
+      <li><a href="suppliers.html" data-section="suppliers"><i>🚚</i> Suppliers</a></li>
+      <li><a href="order.html" data-section="orders"><i>🛒</i> Orders</a></li>
+    </ul>
+  </div>
+
+  <div class="content">
+    <button id="toggle-btn">☰</button>
+
+    <section id="suppliers" class="section active">
+      <h1>Suppliers</h1>
+
+      <form id="supplier-form">
+        <input type="text" id="supplier-name" placeholder="Supplier Name" required />
+        <input type="text" id="supplier-contact" placeholder="Contact" required />
+        <button type="submit">Add Supplier</button>
+      </form>
+
+      <table id="supplier-table">
+        <thead>
+          <tr>
+            <th>Name</th>
+            <th>Contact</th>
+            <th></th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </section>
+  </div>
+
+  <script src="script.js"></script>
+</body>

@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Orders Management</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="sidebar" id="sidebar">
+    <h2 class="logo">Inventory</h2>
+    <button id="close-btn">×</button>
+    <ul>
+      <li><a href="index.html"><i>📦</i> Products</a></li>
+      <li><a href="suppliers.html"><i>🚚</i> Suppliers</a></li>
+      <li><a href="order.html" class="active"><i>🛒</i> Orders</a></li>
+    </ul>
+  </div>
+
+  <div class="content">
+    <button id="toggle-btn">☰</button>
+
+    <section id="orders" class="section active">
+      <h1>Orders</h1>
+
+      <form id="order-form">
+        <div id="items-container">
+          <h3>Items</h3>
+          <div class="item-row">
+            <select class="product-id" required>
+              <option value="">Select Product</option>
+            </select>
+            <input type="number" class="qty" placeholder="Quantity" required />
+            <input type="number" class="price" placeholder="Price" required />
+          </div>
+        </div>
+
+        <select id="order-supplierId" required>
+          <option value="">Select Supplier</option>
+        </select>
+        <select id="order-status" required>
+          <option value="pending">Pending</option>
+          <option value="completed">Completed</option>
+          <option value="cancelled">Cancelled</option>
+        </select>
+        <button type="submit">Add Order</button>
+      </form>
+
+      <table id="order-table">
+        <thead>
+          <tr>
+            <th>ID</th>
+            <th>Items</th>
+            <th>Supplier</th>
+            <th>Status</th>
+            <th></th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </section>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/svg+xml" href="assets/logo.png" />
+  <title>Inventory System</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Sidebar -->
+  <div class="sidebar" id="sidebar">
+    <h2 class="logo">Inventory</h2>
+    <button id="close-btn">×</button>
+    <ul>
+      <li><a href="index.html" data-section="products"><i>📦</i> Products</a></li>
+      <li><a href="suppliers.html" data-section="suppliers"><i>🚚</i> Suppliers</a></li>
+      <li><a href="order.html" data-section="orders"><i>🛒</i> Orders</a></li>
+    </ul>
+  </div>
+
+  <!-- Content -->
+  <div class="content">
+    <button id="toggle-btn">☰</button>
+
+    <!-- Products (Home Page) -->
+    <section id="products" class="section active">
+      <h1>Products</h1>
+
+      <!-- Form -->
+      <form id="product-form">
+        <input type="text" id="sku" placeholder="SKU" required />
+        <input type="text" id="name" placeholder="Product Name" required />
+        <input type="number" id="price" placeholder="Price" min="0" required />
+        <input type="number" id="stock" placeholder="Stock" min="0" required />
+        <button type="submit">Add Product</button>
+      </form>
+
+      <!-- Table of Products -->
+      <table id="product-table">
+        <thead>
+          <tr>
+            <th>SKU</th>
+            <th>Name</th>
+            <th>Price</th>
+            <th>Stock</th>
+            <th></th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </section>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
